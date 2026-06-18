@@ -6,6 +6,10 @@ __pycache__/
 # C extensions
 *.so
 
+biobert_symptom_classifier/
+results/
+logs/
+
 # Distribution / packaging
 .Python
 build/
